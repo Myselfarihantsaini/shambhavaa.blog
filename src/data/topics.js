@@ -16,7 +16,7 @@ export const TOPICS = {
   'divisional-charts': { label: 'Divisional Charts', group: 'method', blurb: 'D2, D9, D10 and the vargas that refine a reading.' },
   'birth-chart': { label: 'Birth Chart', group: 'method', blurb: 'How a kundli is structured and how to read it whole.' },
   nakshatra: { label: 'Nakshatra', group: 'method', blurb: 'The 27 lunar mansions and their temperaments.' },
-  horoscopes: { label: 'Horoscope 2026', group: 'forecast', blurb: 'Month-by-month forecasts for each Moon sign and Lagna.' },
+  horoscopes: { label: 'Horoscopes', group: 'forecast', blurb: 'Month-by-month forecasts for each Moon sign and Lagna.' },
   resources: { label: 'Learn Astrology', group: 'method', blurb: 'Method notes: career, marriage timing, remedies and more.' },
   services: { label: 'Consultations', group: 'service', blurb: 'One-to-one readings, what they cover and how to prepare.' },
   trust: { label: 'Policies', group: 'meta', blurb: '' },

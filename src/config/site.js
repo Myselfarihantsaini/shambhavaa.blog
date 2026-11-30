@@ -79,7 +79,7 @@ export const NAV = [
   { label: 'Planets', href: '/planets/' },
   { label: 'Houses & Lords', href: '/house-lords/' },
   { label: 'Dasha', href: '/mahadasha/' },
-  { label: 'Horoscope 2026', href: '/horoscopes/' },
+  { label: 'Horoscopes', href: '/horoscopes/' },
   { label: 'Learn', href: '/resources/' },
   { label: 'Free Kundli', href: '/tools/kundli-chart/' },
 ];

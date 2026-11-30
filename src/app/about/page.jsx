@@ -54,7 +54,7 @@ export default function AboutPage() {
       <ul>
         <li><a href="/planets/">Planet guides</a> — each graha, house by house.</li>
         <li><a href="/house-lords/">House lords</a> and <a href="/mahadasha/">dasha</a> method.</li>
-        <li><a href="/horoscopes/">Horoscope 2026</a> — month-by-month forecasts by sign.</li>
+        <li><a href="/horoscopes/">Horoscopes</a> — month-by-month forecasts by sign.</li>
         <li><a href="/tools/kundli-chart/">A free kundli generator</a> that runs in your browser.</li>
       </ul>
 

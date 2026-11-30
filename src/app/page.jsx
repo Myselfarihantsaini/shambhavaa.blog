@@ -109,7 +109,7 @@ export default function Home() {
         {/* Rashis */}
         <section className="section" aria-labelledby="rashi-title">
           <div className="section__head">
-            <h2 id="rashi-title">Rashifal 2026 — pick your sign</h2>
+            <h2 id="rashi-title">Rashifal — pick your sign</h2>
             <a href="/horoscopes/">All forecasts →</a>
           </div>
           <p className="section__intro">Read for your Moon sign first; if you know your Ascendant (Lagna), read that too.</p>
