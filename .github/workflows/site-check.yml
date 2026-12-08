@@ -1,0 +1,27 @@
+name: Site check (DNS and HTTPS)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: DNS
+        run: |
+          for h in shambhavaa.blog www.shambhavaa.blog; do echo "== $h"; dig +short A $h; dig +short CNAME $h; dig +short CAA $h; done
+          dig +short NS shambhavaa.blog
+      - name: Certificate served by the site
+        run: |
+          for h in shambhavaa.blog www.shambhavaa.blog; do
+            echo "== $h"
+            echo | openssl s_client -connect $h:443 -servername $h 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName || echo "no certificate"
+          done
+      - name: HTTP responses
+        run: |
+          for u in http://shambhavaa.blog/ https://shambhavaa.blog/ http://www.shambhavaa.blog/; do
+            echo "== $u"; curl -sSIk --max-time 20 "$u" | head -8 || true
+          done
