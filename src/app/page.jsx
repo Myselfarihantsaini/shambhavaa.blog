@@ -62,7 +62,7 @@ export default function Home() {
               return (
                 <a
                   key={p}
-                  href={`/${p}/`}
+                  href={n ? `/${p}/` : undefined}
                   className={`planet${n ? '' : ' planet--soon'}`}
                   style={{ '--tile-bg': s.bg, '--tile-fg': s.fg }}
                 >

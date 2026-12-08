@@ -18,7 +18,9 @@ import AdSlot from '../../../components/AdSlot';
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getAllPosts().map((p) => ({ category: p.category, slug: p.slug }));
+  return getAllPosts()
+    .filter((p) => p.category !== 'trust')
+    .map((p) => ({ category: p.category, slug: p.slug }));
 }
 
 export function generateMetadata({ params }) {

@@ -1,5 +1,5 @@
 import { getCategories, getPostsByCategory } from '../../lib/posts';
-import { topicInfo, topicStyle, PLANET_ORDER } from '../../data/topics';
+import { topicInfo, topicStyle } from '../../data/topics';
 import { pageMeta, breadcrumbSchema, itemListSchema, faqSchema } from '../../lib/seo';
 import PostCard from '../../components/PostCard';
 import Breadcrumbs from '../../components/Breadcrumbs';
@@ -11,7 +11,9 @@ import AdSlot from '../../components/AdSlot';
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return Array.from(new Set([...getCategories(), ...PLANET_ORDER, 'nakshatra'])).map((category) => ({ category }));
+  return getCategories()
+    .filter((c) => c !== 'trust' && listed(c).length > 0)
+    .map((category) => ({ category }));
 }
 
 function listed(category) {
