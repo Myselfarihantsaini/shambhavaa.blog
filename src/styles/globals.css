@@ -587,3 +587,30 @@ input[type='email'], input[type='search'], input[type='text'] { border-radius: 0
 .tdy-panch { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 0 2rem; margin-top: 2.25rem; border-top: 2px solid var(--night); }
 .tdy-panch div { padding: 0.85rem 0; border-bottom: 1px solid var(--rule); }
 .tdy-panch b { display: block; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+
+/* Ask box: the question section above the footer on every page */
+.ask { background: var(--wash); margin-top: 4.5rem; padding: clamp(2.5rem, 5vw, 4rem) 0; scroll-margin-top: 1rem; }
+.ask + .footer { margin-top: 0; }
+.ask__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1.5rem clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.ask h2 { font-size: clamp(1.9rem, 3.8vw, 2.7rem); color: var(--night); }
+.ask__lede { color: var(--ink-2); max-width: 34em; margin: 0; }
+.ask label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.4rem; }
+.ask textarea { display: block; width: 100%; min-height: 6.5rem; font: inherit; line-height: 1.5; color: var(--ink); background: var(--surface); border: 1.5px solid var(--night); border-radius: 0; padding: 0.7rem 0.8rem; resize: vertical; }
+.ask textarea::placeholder { color: var(--ink-3); opacity: 1; }
+.ask__actions { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: center; margin-top: 1rem; }
+.ask__actions a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.ask__fallback { margin: 0.9rem 0 0; font-size: 0.95rem; color: var(--ink-2); }
+.ask__fallback:empty { margin: 0; }
+@media (max-width: 760px) { .ask__grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Slim bar on phones: sits under the cookie banner (z-index 90) and is hidden while that banner is open */
+.askbar { display: none; }
+@media (max-width: 760px) {
+  .askbar { position: fixed; z-index: 80; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 0.25rem; padding: 0.5rem 0.25rem calc(0.5rem + env(safe-area-inset-bottom, 0px)) var(--gutter); background: var(--night); color: #F8F2E9; border-top: 1px solid rgba(248, 242, 233, 0.3); }
+  .askbar[hidden] { display: none; }
+  .askbar .btn { flex: 1 1 auto; min-height: 44px; padding: 0.6rem 1rem; }
+  .askbar__book { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 0.9rem; color: #F8F2E9; font-weight: 700; }
+  .askbar__book:hover { color: #F8F2E9; }
+  .askbar__close { flex: 0 0 44px; width: 44px; height: 44px; background: none; border: 0; padding: 0; color: #F8F2E9; font: inherit; font-size: 1.7rem; line-height: 1; cursor: pointer; }
+}
+@media print { .ask, .askbar { display: none !important; } }

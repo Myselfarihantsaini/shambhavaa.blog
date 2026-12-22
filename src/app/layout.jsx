@@ -4,6 +4,8 @@ import '../styles/globals.css';
 import Masthead from '../components/Masthead';
 import SiteFooter from '../components/SiteFooter';
 import CookieConsent from '../components/CookieConsent';
+import AskBox from '../components/AskBox';
+import AskBar from '../components/AskBar';
 import Analytics, { ConsentDefaults } from '../components/Analytics';
 import JsonLd from '../components/JsonLd';
 import { SITE } from '../config/site';
@@ -83,8 +85,10 @@ export default function RootLayout({ children }) {
       <body>
         <Masthead />
         <main id="main">{children}</main>
+        <AskBox />
         <SiteFooter liveTopics={liveTopics} />
         <CookieConsent />
+        <AskBar />
         <Analytics />
       </body>
     </html>

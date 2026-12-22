@@ -43,6 +43,11 @@ export function bookingHref() {
   return `${BOOKING.url}/book/`;
 }
 
+// WhatsApp number that questions from the ask box and the phone bar open a chat with (country code first, no plus sign).
+export const WHATSAPP = {
+  number: '919057918251',
+};
+
 export const SOCIAL = [
   { label: 'Instagram', href: 'https://www.instagram.com/sham_bhavaa/' },
   { label: 'WhatsApp channel', href: 'https://whatsapp.com/channel/0029VbC4J9rJENy0bajwXS1I' },
