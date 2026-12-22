@@ -30,7 +30,7 @@ export const AUTHOR = {
 // The consultation and booking website.
 export const BOOKING = {
   url: 'https://shambhavaa.com',
-  label: 'Book a consultation',
+  label: 'Book a reading',
   host: 'shambhavaa.com',
 };
 
@@ -38,21 +38,24 @@ export const BOOKING = {
  * Link to the booking site with UTM tags, so visits coming from the blog
  * show up as "shambhavaa.blog / referral" in the booking site's analytics.
  */
-export function bookingHref(campaign = 'site', content) {
-  const params = new URLSearchParams({
-    utm_source: 'shambhavaa.blog',
-    utm_medium: 'referral',
-    utm_campaign: campaign,
-  });
-  if (content) params.set('utm_content', content);
-  return `${BOOKING.url}/?${params.toString()}`;
+export function bookingHref() {
+  // A plain link: the booking site does not use tracking tags.
+  return `${BOOKING.url}/book/`;
 }
 
 export const SOCIAL = [
   { label: 'Instagram', href: 'https://www.instagram.com/sham_bhavaa/' },
   { label: 'WhatsApp channel', href: 'https://whatsapp.com/channel/0029VbC4J9rJENy0bajwXS1I' },
-  { label: 'Threads', href: 'https://www.threads.com/myself_arihant' },
-  { label: 'Tumblr', href: 'https://www.tumblr.com/shambhava' },
+  { label: 'Threads', href: 'https://www.threads.com/@myself_arihant' },
+  { label: 'Substack', href: 'https://astroseeker.substack.com' },
+];
+
+// Pages on the main site that the journal points to.
+export const MAIN = [
+  { label: 'Readings and fees', href: 'https://shambhavaa.com/astrology/', note: 'One question, the full reading, marriage matching and more, with fees for your country.' },
+  { label: 'Free tools', href: 'https://shambhavaa.com/tools/', note: 'Kundli, Moon sign and dasha, kundli matching, Sade Sati dates.' },
+  { label: 'Learn astrology', href: 'https://shambhavaa.com/classes/', note: 'The basics of Vedic astrology, taught live from January 2027.' },
+  { label: 'Sample reports', href: 'https://shambhavaa.com/samples/', note: 'See what a reading and a written report look like before you pay.' },
 ];
 
 export const ANALYTICS = {
@@ -81,5 +84,5 @@ export const NAV = [
   { label: 'Dasha', href: '/mahadasha/' },
   { label: 'Horoscopes', href: '/horoscopes/' },
   { label: 'Learn', href: '/resources/' },
-  { label: 'Free Kundli', href: '/tools/kundli-chart/' },
+  { label: 'Free tools', href: 'https://shambhavaa.com/tools/' },
 ];

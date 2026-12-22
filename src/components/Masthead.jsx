@@ -5,8 +5,8 @@ export default function Masthead() {
     <header className="masthead">
       <a className="skip-link" href="#main">Skip to content</a>
       <div className="masthead__inner wrap">
-        <a href="/" className="masthead__logo" aria-label={`${SITE.name} — home`}>
-          <img src={SITE.logo} alt={`${SITE.name} ${SITE.tagline}`} width="808" height="184" />
+        <a href="/" className="masthead__word" aria-label={`${SITE.name} journal, home`}>
+          {SITE.name} <span>Journal</span>
         </a>
 
         <nav className="masthead__nav" aria-label="Main">
@@ -21,7 +21,7 @@ export default function Masthead() {
 
         <div className="masthead__actions">
           <a href="/search/" className="masthead__search">Search</a>
-          <a href={bookingHref('header')} className="btn btn--gold" rel="noopener">
+          <a href={bookingHref()} className="btn btn--gold" rel="noopener">
             {BOOKING.label}
           </a>
         </div>
@@ -38,7 +38,7 @@ export default function Masthead() {
               <li><a href="/articles/">All articles</a></li>
               <li><a href="/search/">Search</a></li>
             </ul>
-            <a href={bookingHref('mobile-menu')} className="btn btn--gold btn--block" rel="noopener">
+            <a href={bookingHref()} className="btn btn--gold btn--block" rel="noopener">
               {BOOKING.label}
             </a>
           </div>

@@ -1,7 +1,4 @@
 import '@fontsource/rozha-one/400.css';
-import '@fontsource/mukta/400.css';
-import '@fontsource/mukta/600.css';
-import '@fontsource/mukta/700.css';
 import '../styles/globals.css';
 
 import Masthead from '../components/Masthead';

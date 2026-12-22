@@ -27,7 +27,7 @@ export default function ContactPage() {
         <div className="box">
           <h2>Consultations</h2>
           <p>Booking, fees and session times are handled on our consultation site.</p>
-          <p><a href={bookingHref('contact')}>{BOOKING.label} →</a></p>
+          <p><a href={bookingHref()}>{BOOKING.label} →</a></p>
         </div>
         <div className="box">
           <h2>Collaborations and press</h2>

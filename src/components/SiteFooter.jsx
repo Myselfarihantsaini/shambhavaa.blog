@@ -1,4 +1,4 @@
-import { SITE, SOCIAL, bookingHref, BOOKING } from '../config/site';
+import { SITE, SOCIAL, MAIN, BOOKING } from '../config/site';
 import { TOPICS, PLANET_ORDER } from '../data/topics';
 import CookieSettingsButton from './CookieSettingsButton';
 
@@ -13,13 +13,13 @@ export default function SiteFooter({ liveTopics = [] }) {
     <footer className="footer">
       <div className="wrap footer__grid">
         <div className="footer__brand">
-          <img src={SITE.logo} alt={SITE.name} width="808" height="184" loading="lazy" />
+          <p className="footer__word">{SITE.name}</p>
           <p>
             A Vedic astrology journal written and edited by Arihant Saini. Articles are for learning and
             reflection; they are not medical, legal or financial advice.
           </p>
-          <a href={bookingHref('footer')} className="footer__book" rel="noopener">
-            Private readings on {BOOKING.host} →
+          <a href={`${BOOKING.url}/`} className="footer__book" rel="noopener">
+            Readings are booked on {BOOKING.host}
           </a>
         </div>
 
@@ -40,7 +40,6 @@ export default function SiteFooter({ liveTopics = [] }) {
             ))}
             <li><a href="/glossary/">Glossary</a></li>
             <li><a href="/articles/">All articles</a></li>
-            <li><a href="/tools/kundli-chart/">Free kundli</a></li>
           </ul>
         </div>
 
@@ -49,10 +48,19 @@ export default function SiteFooter({ liveTopics = [] }) {
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/contact/">Contact</a></li>
-            <li><a href="/services/">Consultations</a></li>
             <li><a href="/editorial-policy/">Editorial policy</a></li>
             <li><a href="/consultation-ethics/">Ethics</a></li>
             <li><a href="/feed.xml">RSS feed</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="footer__heading">Main site</h2>
+          <ul>
+            {MAIN.map((m) => (
+              <li key={m.href}><a href={m.href} rel="noopener">{m.label}</a></li>
+            ))}
+            <li><a href={`${BOOKING.url}/reviews/`} rel="noopener">Reviews</a></li>
           </ul>
         </div>
 

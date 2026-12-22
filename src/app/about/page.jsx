@@ -28,7 +28,7 @@ export default function AboutPage() {
       <h2 id="arihant-saini">Who writes it</h2>
       <p>
         Shambhavaa is written and edited by <strong>Arihant Saini</strong>, a Vedic astrologer who also reads
-        charts privately through <a href={bookingHref('about')}>{BOOKING.host}</a>. The articles grow out
+        charts privately through <a href={bookingHref()}>{BOOKING.host}</a>. The articles grow out
         of the questions people bring to those readings: why a dasha feels the way it does, what a house lord
         is doing in a difficult house, how marriage or career timing is actually judged.
       </p>
@@ -67,7 +67,7 @@ export default function AboutPage() {
         ))}
       </ul>
       <p>
-        <a className="btn btn--ink" href={bookingHref('about')} style={{ color: 'var(--paper)' }}>
+        <a className="btn btn--ink" href={bookingHref()}>
           {BOOKING.label}
         </a>{' '}
         <a href="/contact/" style={{ marginLeft: '1rem' }}>Contact</a>

@@ -1,39 +1,23 @@
 ---
 title: "Refund and Cancellation Policy | Shambhavaa"
 noindex: true
-description: "Understand the refund, cancellation, rescheduling, and no-show policies for astrology consultations at Shambhavaa."
+description: "Fees for Shambhavaa readings are not refunded once paid. Readings are booked on shambhavaa.com, where the full policy is kept."
 ---
 
 # Refund and Cancellation Policy
 
-**Last Updated: May 2026**
+**Last Updated: December 2026**
 
-At Shambhavaa, we invest significant time in preparing your astrological charts (calculating D1, divisional charts, dasha timelines, and transits) before your scheduled consultation. Because of the preparation required, we maintain a strict policy regarding cancellations, rescheduling, and refunds.
+This journal does not sell anything. Readings, reports and the astrology course are booked on [shambhavaa.com](https://shambhavaa.com/).
 
-By booking a consultation with us, you agree to the following terms:
+## No refunds
 
-## 1. Cancellation and Refund Policy
-- **Advance Cancellations:** If you need to cancel your appointment, you must notify us via WhatsApp at least **48 hours** before your scheduled consultation time to be eligible for a refund.
-- **Processing Fees:** Approved refunds may be subject to a small deduction to cover payment gateway processing fees.
-- **Post-Preparation/Late Cancellations:** If you cancel within **48 hours** of your session, the astrologer has already completed the necessary chart preparation. In this case, no refund will be issued.
-- **Completed Sessions:** Once a consultation has been provided, absolutely no refunds will be issued under any circumstances. Astrology is subjective, and refunds are not granted based on dissatisfaction with the reading or disagreement with the astrological interpretation.
+Fees are not refunded once paid. Every reading is prepared for you personally, and work on your chart begins when you book.
 
-## 2. Rescheduling Policy
-We understand that emergencies happen. If you need to reschedule your appointment, please contact us at least **24 hours** prior to your scheduled time.
-- We allow **one** free rescheduling per booking.
-- Subsequent requests to reschedule may incur an administrative fee.
-- If you request to reschedule with less than **24 hours** notice, it will be treated as a no-show, and you will need to book and pay for a new session.
+## The full policy
 
-## 3. No-Show Policy
-A "no-show" occurs when a client fails to attend the scheduled consultation call (or does not respond on WhatsApp at the agreed time) without prior notice.
-- If you are more than **15 minutes** late for your scheduled appointment, the session will be considered a no-show.
-- No refunds are provided for no-shows.
-- If you miss your session, you will be required to make a new booking at full price to receive a consultation.
+The policy that applies to your booking is the one on the main site: [Refunds and cancellation on shambhavaa.com](https://shambhavaa.com/refund-cancellation-policy.html).
 
-## 4. Astrologer Cancellations
-In the rare event that the astrologer needs to cancel or postpone the session due to illness, technical failure, or an unforeseen emergency, you will be notified immediately. You will have the option to:
-- Reschedule to the next available date, or
-- Receive a full refund.
+## Questions
 
-## 5. Contact Us
-For any questions regarding cancellations or to request a schedule change, please reach out to us via our [Contact Page](/contact).
+For anything about a booking, write on WhatsApp from the [contact page](/contact/).
