@@ -2,6 +2,7 @@
 title: "Marriage Astrology Consultation | Shambhavaa"
 date: "2026-05-31T10:02:47.000Z"
 description: "A Vedic astrology consultation for marriage timing, compatibility and relationship patterns, read from D1, D9, the 7th house and dashas."
+canonical: "https://shambhavaa.com/marriage-astrology-consultation.html"
 ---
 
 # Marriage Astrology Consultation

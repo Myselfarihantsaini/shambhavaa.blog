@@ -2,6 +2,7 @@
 title: "Rahu Ketu and Kaal Sarpa Consultation | Shambhavaa"
 date: "2026-05-31T10:02:47.000Z"
 description: "A consultation on Rahu, Ketu and Kaal Sarpa yoga: what the nodes show in your chart, their dashas and transits, and remedies without fear."
+canonical: "https://shambhavaa.com/rahu-ketu-kaal-sarpa-consultation.html"
 ---
 
 # Rahu Ketu and Kaal Sarpa Consultation
