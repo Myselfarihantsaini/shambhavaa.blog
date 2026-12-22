@@ -18,14 +18,15 @@ export function clip(text = '', max = 158) {
 }
 
 /** Build Next.js metadata with canonical, Open Graph and Twitter tags. */
-export function pageMeta({ title, description, path = '/', image, type = 'website', noindex = false, article }) {
+export function pageMeta({ title, description, path = '/', image, type = 'website', noindex = false, article, canonical }) {
   const url = abs(path);
   const img = abs(image || SITE.ogImage);
   description = clip(description);
   return {
     title,
     description,
-    alternates: { canonical: url },
+    // An article that also lives on shambhavaa.com names that copy as the original, so search engines count the two as one.
+    alternates: { canonical: canonical || url },
     robots: noindex ? { index: false, follow: true } : undefined,
     openGraph: {
       type,

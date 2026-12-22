@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/why-rahu-makes-you-obsessive.html"
 title: "Why Rahu Makes You Obsessive — The Dark Psychology of Rahu in Vedic Astrology"
 seoTitle: "Why Rahu Makes You Obsessive: Rahu Psychology"
 description: "Why Rahu creates obsession, restlessness and craving in Vedic astrology, how its house and dasha show where, and how to work with it."

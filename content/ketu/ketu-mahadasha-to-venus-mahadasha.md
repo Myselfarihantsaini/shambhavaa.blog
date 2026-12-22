@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/ketu-mahadasha-to-venus-mahadasha.html"
 title: "What Happens When Ketu Mahadasha Ends and Venus Mahadasha Begins?"
 seoTitle: "Ketu Mahadasha to Venus Mahadasha: What Changes"
 description: "What happens when Ketu dasha ends and Venus dasha begins: the shift in relationships, money and comfort, and how to judge it from your chart."

@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/sun-in-1st-house-vedic-astrology.html"
 title: "Sun in the 1st House in Vedic Astrology: Identity, Ego, and the Psychology of Becoming"
 seoTitle: "Sun in 1st House in Vedic Astrology"
 description: "Sun in the 1st house: confidence, leadership, ego and health, how the sign changes it, and the lessons this placement brings."

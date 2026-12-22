@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/why-saturn-creates-emotional-isolation.html"
 title: "Why Saturn Creates Emotional Isolation - The Deep Psychological Mechanics of Saturn in Vedic Astrology"
 seoTitle: "Why Saturn Creates Emotional Isolation"
 date: "2026-05-08T12:00:00.000Z"

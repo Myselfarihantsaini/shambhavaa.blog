@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/sun-and-venus-in-1st-house.html"
 title: "Sun and Venus in the 1st House in Vedic Astrology: Beauty, Desire, Ego, Charm, and the Psychology of Validation"
 seoTitle: "Sun and Venus in 1st House in Vedic Astrology"
 description: "Sun and Venus together in the Ascendant: charm, pride, desire for approval and relationship patterns, and how sign and combustion change it."

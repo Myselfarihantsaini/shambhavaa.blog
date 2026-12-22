@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/resources/why-navamsa-is-important-for-marriage.html"
 title: "Why Navamsa Is Important for Marriage Prediction"
 date: "2026-05-31T10:02:47.000Z"
 description: "Why astrologers check the Navamsa (D9) for marriage: the 7th house and Venus in D9, the D9 Lagna, and how it confirms or changes the D1 promise."

@@ -35,6 +35,7 @@ export function generateMetadata({ params }) {
       image: post.image,
       type: isArticle ? 'article' : 'website',
       noindex: post.noindex,
+      canonical: post.meta.canonical,
       article: isArticle
         ? {
             publishedTime: post.date,

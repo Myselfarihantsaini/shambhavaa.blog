@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/how-to-judge-mahadasha-results-from-d1-d9-and-transit.html"
 title: "How to Judge Mahadasha Results from D1, D9 and Transit"
 seoTitle: "How to Judge Mahadasha Results: D1, D9 and Transits"
 description: "A step-by-step method to predict a Mahadasha: the dasha lord in D1, its strength in D9, the houses it rules and the transits that trigger it."

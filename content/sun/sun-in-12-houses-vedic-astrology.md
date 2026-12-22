@@ -1,4 +1,5 @@
 ---
+canonical: "https://shambhavaa.com/posts/sun-in-12-houses-vedic-astrology.html"
 title: "Sun in the 12 Houses in Vedic Astrology: Identity, Ego, Purpose, and the Psychology of Recognition"
 seoTitle: "Sun in the 12 Houses in Vedic Astrology"
 description: "The Sun in each house from 1st to 12th: identity, ego, authority, the father and where you seek recognition, explained house by house."
