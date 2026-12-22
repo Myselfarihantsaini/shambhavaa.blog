@@ -10,6 +10,7 @@ import JsonLd from '../../../components/JsonLd';
 import Toc from '../../../components/Toc';
 import FAQ from '../../../components/FAQ';
 import BookingCta from '../../../components/BookingCta';
+import TryOnChart from '../../../components/TryOnChart';
 import AuthorBox from '../../../components/AuthorBox';
 import ShareLinks from '../../../components/ShareLinks';
 import PostCard from '../../../components/PostCard';
@@ -157,6 +158,8 @@ export default function ArticlePage({ params }) {
               content={post.slug}
             />
           )}
+
+          <TryOnChart category={post.category} />
 
           {!isService && !isTrust && <AdSlot name="articleEnd" />}
 
