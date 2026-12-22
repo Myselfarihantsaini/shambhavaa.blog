@@ -1,6 +1,7 @@
 import JsonLd from '../components/JsonLd';
 import Newsletter from '../components/Newsletter';
 import AdSlot from '../components/AdSlot';
+import TodayCard from '../components/TodayCard';
 import { getArticles } from '../lib/posts';
 import { TOPICS, PLANET_ORDER, RASHIS, topicLabel } from '../data/topics';
 import { SITE, MAIN, BOOKING, bookingHref } from '../config/site';
@@ -40,6 +41,8 @@ export default function Home() {
       </section>
 
       <div className="wrap">
+        <TodayCard />
+
         <section className="section" aria-labelledby="latest-title">
           <div className="section__head">
             <h2 id="latest-title">New articles</h2>

@@ -559,3 +559,31 @@ input[type='email'], input[type='search'], input[type='text'] { border-radius: 0
 .footer__grid { grid-template-columns: minmax(0, 1.5fr) repeat(5, minmax(0, 1fr)); }
 @media (max-width: 1100px) { .footer__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .footer__brand { grid-column: 1 / -1; } }
 @media (max-width: 600px) { .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* "How will your day be?": the Moon wheel and the day's reading (same script as shambhavaa.com) */
+.today__lede { max-width: 62ch; color: var(--ink-2); margin: 0 0 1.75rem; }
+.tdy { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 2rem clamp(1.75rem, 5vw, 4.5rem); align-items: center; }
+.tdy-pic { text-align: center; }
+.tdy-w { max-width: 320px; width: 100%; height: auto; }
+.tdy-w .s { fill: var(--bg); stroke: var(--night); stroke-width: 1.5; }
+.tdy-w .me .s { fill: #E8D6B8; }
+.tdy-w .mo .s { fill: var(--night); }
+.tdy-w text { font-family: var(--text); font-size: 12px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+.tdy-w .mo text { fill: #F8F2E9; }
+.tdy-w .c1 { font-size: 11px; font-weight: 500; fill: var(--ink-3); }
+.tdy-w .c2 { font-family: var(--display); font-size: 19px; font-weight: 400; fill: var(--night); }
+.tdy-w .dark { fill: var(--night); }
+.tdy-w .lit { fill: var(--gold); }
+.tdy-w .rim { fill: none; stroke: var(--night); stroke-width: 1.5; }
+.tdy-head { font-family: var(--display); font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.15; color: var(--night); margin: 0.4rem 0 0.75rem; }
+.tdy-txt p { margin: 0; }
+.tdy-txt p + p { margin-top: 0.75rem; }
+.tdy-txt .small { font-size: 0.95rem; color: var(--ink-3); }
+.tdy-txt .field { margin-bottom: 1.25rem; }
+.tdy-txt label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.4rem; }
+.tdy-txt select { width: 100%; max-width: 340px; font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--night); border-radius: 0; padding: 0.7rem 0.8rem; min-height: 48px; }
+.tdy-txt .acts { display: flex; flex-wrap: wrap; gap: 1rem 1.75rem; align-items: center; }
+.tdy-txt .btn.dark { background: var(--night); color: #F8F2E9; }
+.tdy-panch { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 0 2rem; margin-top: 2.25rem; border-top: 2px solid var(--night); }
+.tdy-panch div { padding: 0.85rem 0; border-bottom: 1px solid var(--rule); }
+.tdy-panch b { display: block; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
