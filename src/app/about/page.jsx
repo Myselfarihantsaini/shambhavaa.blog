@@ -55,7 +55,7 @@ export default function AboutPage() {
         <li><a href="/planets/">Planet guides</a> — each graha, house by house.</li>
         <li><a href="/house-lords/">House lords</a> and <a href="/mahadasha/">dasha</a> method.</li>
         <li><a href="/horoscopes/">Horoscopes</a> — month-by-month forecasts by sign.</li>
-        <li><a href="/tools/kundli-chart/">A free kundli generator</a> that runs in your browser.</li>
+        <li><a href="https://shambhavaa.com/tools/five-minute-kundli/" rel="noopener">A free 5-minute kundli</a>, on shambhavaa.com with the other free tools.</li>
       </ul>
 
       <h2>Elsewhere</h2>

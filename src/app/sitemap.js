@@ -30,8 +30,6 @@ export default function sitemap() {
     ...articles.map((p) => ({ url: u(p.url), lastModified: p.updated, changeFrequency: 'monthly', priority: 0.9 })),
     ...services.map((p) => ({ url: u(p.url), lastModified: p.updated, changeFrequency: 'monthly', priority: 0.6 })),
     ...publishedTags().map((t) => ({ url: u(`/tag/${t.slug}/`), changeFrequency: 'weekly', priority: 0.4 })),
-    { url: u('/tools/kundli-chart/'), changeFrequency: 'monthly', priority: 0.8 },
-    { url: u('/tools/perfume-oracle/'), changeFrequency: 'monthly', priority: 0.5 },
     ...pages,
   ];
 }
