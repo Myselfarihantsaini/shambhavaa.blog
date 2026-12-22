@@ -63,7 +63,7 @@ Good questions to answer (search them on Quora):
 | Why is Navamsa important for marriage? | /resources/why-navamsa-is-important-for-marriage/ |
 | How is career judged in a kundli? | /resources/how-career-is-judged-from-kundli/ |
 | What does Rahu in the 9th house mean? | /rahu/rahu-in-9th-house-vedic-astrology/ |
-| How do I make my kundli for free? | /tools/kundli-chart/ |
+| How do I make my kundli for free? | https://shambhavaa.com/tools/five-minute-kundli/ (the tool lives on the main site now) |
 
 ---
 
