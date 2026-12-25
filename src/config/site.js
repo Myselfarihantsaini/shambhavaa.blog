@@ -7,7 +7,7 @@ export const SITE = {
   locale: 'en_IN',
   language: 'en',
   description:
-    'Shambhavaa is a Vedic astrology journal by Arihant Saini: house-by-house planet guides, dasha and transit explainers, yearly horoscopes and free kundli tools, written to be read slowly.',
+    'Vedic astrology guides by Arihant Saini: planets house by house, dasha and transits, yearly horoscopes and free kundli tools, in plain language.',
   email: 'shambhavaa.reviews@gmail.com',
   logo: '/images/brand/shambhavaa-logo.webp',
   logoPng: '/images/brand/shambhavaa-logo.png',
