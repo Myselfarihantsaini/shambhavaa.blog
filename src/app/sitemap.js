@@ -7,6 +7,8 @@ export const dynamic = 'force-static';
 const u = (p) => `${SITE.url}${p}`;
 
 export default function sitemap() {
+  // Articles whose original is on shambhavaa.com name that page as canonical, so only our own originals are listed here.
+  const own = (p) => !p.meta?.canonical;
   const articles = getArticles();
   const services = getPostsByCategory('services').filter((p) => !p.noindex);
   const newest = articles[0]?.updated || new Date().toISOString();
@@ -27,8 +29,8 @@ export default function sitemap() {
     { url: u('/articles/'), lastModified: newest, changeFrequency: 'daily', priority: 0.8 },
     { url: u('/planets/'), lastModified: newest, changeFrequency: 'weekly', priority: 0.8 },
     ...sections,
-    ...articles.map((p) => ({ url: u(p.url), lastModified: p.updated, changeFrequency: 'monthly', priority: 0.9 })),
-    ...services.map((p) => ({ url: u(p.url), lastModified: p.updated, changeFrequency: 'monthly', priority: 0.6 })),
+    ...articles.filter(own).map((p) => ({ url: u(p.url), lastModified: p.updated, changeFrequency: 'monthly', priority: 0.9 })),
+    ...services.filter(own).map((p) => ({ url: u(p.url), lastModified: p.updated, changeFrequency: 'monthly', priority: 0.6 })),
     ...publishedTags().map((t) => ({ url: u(`/tag/${t.slug}/`), changeFrequency: 'weekly', priority: 0.4 })),
     ...pages,
   ];
