@@ -86,10 +86,10 @@ export default function Home() {
 
         <section className="section" aria-labelledby="rashi-title">
           <div className="section__head">
-            <h2 id="rashi-title">Yearly forecast by sign</h2>
-            <a href="/horoscopes/">All forecasts</a>
+            <h2 id="rashi-title">2027 forecast by Moon sign</h2>
+            <a href="https://shambhavaa.com/horoscope-2027/">All 12 signs</a>
           </div>
-          <p className="section__intro">Read your Moon sign first. If you know your rising sign, read that too.</p>
+          <p className="section__intro">Read your Moon sign. The pages open on shambhavaa.com. The older ones are here: <a href="/horoscopes/">2026 forecasts</a>.</p>
           <ul className="rashis">
             {RASHIS.map((r) => (
               <li key={r.en}>
