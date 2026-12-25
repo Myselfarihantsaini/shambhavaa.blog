@@ -1,8 +1,9 @@
 ---
 canonical: "https://shambhavaa.com/resources/how-marriage-timing-is-checked.html"
 title: "How Marriage Timing Is Checked in Vedic Astrology"
+seoTitle: "Marriage Timing in Vedic Astrology: How It Is Checked"
 date: "2026-05-31T10:02:47.000Z"
-description: "Discover the astrological framework behind marriage timing astrology. Learn how the 7th house, Navamsa chart, Jupiter, Venus, and dasha cycles predict marriage."
+description: "How marriage timing is checked in Vedic astrology: the 7th house and its lord, Venus, Jupiter, the D9 chart, dasha periods and transits, step by step."
 ---
 
 # How Marriage Timing Is Checked in Vedic Astrology
@@ -97,3 +98,5 @@ If you are facing delays or confusion regarding your marital timeline, a structu
 
 **Ready to understand your relationship timeline?**
 [Book a Marriage Astrology Consultation at Shambhavaa](/contact)
+
+No planet in your 7th house? Read [what an empty 7th house means for marriage](/house-lords/empty-7th-house-marriage-vedic-astrology/).

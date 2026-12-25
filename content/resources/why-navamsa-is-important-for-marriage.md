@@ -1,6 +1,7 @@
 ---
 canonical: "https://shambhavaa.com/resources/why-navamsa-is-important-for-marriage.html"
 title: "Why Navamsa Is Important for Marriage Prediction"
+seoTitle: "Why the Navamsa (D9) Chart Matters for Marriage"
 date: "2026-05-31T10:02:47.000Z"
 description: "Why astrologers check the Navamsa (D9) for marriage: the 7th house and Venus in D9, the D9 Lagna, and how it confirms or changes the D1 promise."
 ---
@@ -78,3 +79,5 @@ If you are facing delays, confusion, or recurring patterns in your romantic life
 
 **Ready to uncover the true reality of your relationships?**
 [Book a Marriage Astrology Consultation at Shambhavaa](/contact)
+
+If the 7th house is empty in one of the two charts, read [what an empty 7th house means](/house-lords/empty-7th-house-marriage-vedic-astrology/).
