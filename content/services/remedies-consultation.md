@@ -2,7 +2,7 @@
 title: "Astrology Remedies Consultation | Shambhavaa"
 date: "2026-05-31T10:02:47.000Z"
 description: "Discover practical and traditional Vedic astrology remedies. Learn about mantras, donations, and disciplines tailored to your specific birth chart."
-canonical: "https://shambhavaa.com/remedies-consultation.html"
+canonical: "https://shambhavaa.com/vedic-kundli-reading.html"
 ---
 
 # Astrology Remedies Consultation
