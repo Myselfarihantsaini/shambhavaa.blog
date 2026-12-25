@@ -48,20 +48,20 @@ export function topicStyle(slug) {
   return TOPIC_STYLE[slug] || { deva: 'ज्योतिष', bg: '#3d3a2c', fg: '#f7f3df' };
 }
 
-// The twelve rashis, with the 2026 horoscope article for each where one exists.
+// The twelve rashis, each with its 2027 forecast by Moon sign on shambhavaa.com.
 export const RASHIS = [
-  { en: 'Aries', deva: 'मेष', url: '/horoscopes/aries-horoscope-2026-month-by-month/' },
-  { en: 'Taurus', deva: 'वृषभ', url: '/house-lords/1st-lord-venus-in-all-12-houses/' },
-  { en: 'Gemini', deva: 'मिथुन', url: '/horoscopes/gemini-horoscope-2026-month-by-month/' },
-  { en: 'Cancer', deva: 'कर्क', url: '/horoscopes/cancer-love-horoscope-2026/' },
-  { en: 'Leo', deva: 'सिंह', url: '/horoscopes/leo-horoscope-2026-january-to-december/' },
-  { en: 'Virgo', deva: 'कन्या', url: '/horoscopes/virgo-horoscope-2026-month-by-month/' },
-  { en: 'Libra', deva: 'तुला', url: '/horoscopes/libra-horoscope-2026-month-by-month/' },
-  { en: 'Scorpio', deva: 'वृश्चिक', url: '/horoscopes/scorpio-horoscope-2026-month-by-month/' },
-  { en: 'Sagittarius', deva: 'धनु', url: '/horoscopes/sagittarius-horoscope-2026-month-by-month/' },
-  { en: 'Capricorn', deva: 'मकर', url: '/horoscopes/capricorn-horoscope-2026-month-by-month/' },
-  { en: 'Aquarius', deva: 'कुम्भ', url: '/horoscopes/aquarius-horoscope-2026-month-by-month/' },
-  { en: 'Pisces', deva: 'मीन', url: '/horoscopes/pisces-horoscope-2026-month-by-month/' },
+  { en: 'Aries', deva: 'मेष', url: 'https://shambhavaa.com/horoscope-2027/aries/' },
+  { en: 'Taurus', deva: 'वृषभ', url: 'https://shambhavaa.com/horoscope-2027/taurus/' },
+  { en: 'Gemini', deva: 'मिथुन', url: 'https://shambhavaa.com/horoscope-2027/gemini/' },
+  { en: 'Cancer', deva: 'कर्क', url: 'https://shambhavaa.com/horoscope-2027/cancer/' },
+  { en: 'Leo', deva: 'सिंह', url: 'https://shambhavaa.com/horoscope-2027/leo/' },
+  { en: 'Virgo', deva: 'कन्या', url: 'https://shambhavaa.com/horoscope-2027/virgo/' },
+  { en: 'Libra', deva: 'तुला', url: 'https://shambhavaa.com/horoscope-2027/libra/' },
+  { en: 'Scorpio', deva: 'वृश्चिक', url: 'https://shambhavaa.com/horoscope-2027/scorpio/' },
+  { en: 'Sagittarius', deva: 'धनु', url: 'https://shambhavaa.com/horoscope-2027/sagittarius/' },
+  { en: 'Capricorn', deva: 'मकर', url: 'https://shambhavaa.com/horoscope-2027/capricorn/' },
+  { en: 'Aquarius', deva: 'कुम्भ', url: 'https://shambhavaa.com/horoscope-2027/aquarius/' },
+  { en: 'Pisces', deva: 'मीन', url: 'https://shambhavaa.com/horoscope-2027/pisces/' },
 ];
 
 export const PLANET_ORDER = ['sun', 'moon', 'mars', 'mercury', 'jupiter', 'venus', 'saturn', 'rahu', 'ketu'];
