@@ -70,6 +70,16 @@ export function topicLabel(slug = '') {
   return TOPICS[slug]?.label || String(slug).replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
+// Titles shown by Google for the sections where "X in Vedic Astrology" does not read well.
+const META_TITLES = {
+  resources: 'Learn Vedic Astrology: Beginner Guides',
+  horoscopes: 'Vedic Horoscopes: Forecasts by Sign',
+  'house-lords': 'House Lords in the 12 Houses: Guides',
+  mahadasha: 'Mahadasha Guides: Planetary Periods',
+  'divisional-charts': 'Divisional Charts: D2, D9 and D10 Guides',
+  'birth-chart': 'How to Read a Vedic Birth Chart: Guides',
+};
+
 export function topicInfo(slug) {
   const extra = CATEGORY_DESCRIPTIONS[slug] || {};
   return {
@@ -77,6 +87,7 @@ export function topicInfo(slug) {
     label: topicLabel(slug),
     blurb: TOPICS[slug]?.blurb || '',
     group: TOPICS[slug]?.group || 'method',
+    metaTitle: META_TITLES[slug] || `${topicLabel(slug)} in Vedic Astrology: Guides`,
     title: extra.title || `${topicLabel(slug)} in Vedic Astrology`,
     description: extra.description || TOPICS[slug]?.blurb || '',
     faqs: extra.faqs || [],
