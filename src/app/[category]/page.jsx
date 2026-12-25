@@ -25,7 +25,7 @@ export function generateMetadata({ params }) {
   const posts = listed(params.category);
   const isServices = params.category === 'services';
   return pageMeta({
-    title: isServices ? 'Vedic Astrology Consultations' : `${info.label} in Vedic Astrology — Guides`,
+    title: isServices ? 'Vedic Astrology Consultations' : info.metaTitle,
     description: info.description || info.blurb,
     path: `/${params.category}/`,
     noindex: posts.length === 0 || params.category === 'trust',
