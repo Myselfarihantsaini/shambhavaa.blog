@@ -43,6 +43,8 @@ Sometimes independence is self-protection.
 
 And sometimes the soul needs peace more than stimulation, social access, or intellectual escape.
 
+**Looking ahead to 2027?** Read the [Aquarius 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/aquarius/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Aquarius Experience in 2026?
 
 Aquarius in 2026 experiences a deep shift around emotional boundaries, burnout, relationships, career direction, financial security, and personal identity. The first half of the year may feel emotionally heavy, mentally overstimulating, and psychologically tiring. The second half brings stronger boundaries, career focus, relationship clarity, and a calmer sense of self.

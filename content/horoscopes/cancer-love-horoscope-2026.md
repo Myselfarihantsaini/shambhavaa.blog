@@ -14,6 +14,8 @@ Not performative love.
 Not emotionally inconsistent situationships.
 Not one-sided emotional labor.
 
+**Looking ahead to 2027?** Read the [Cancer 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/cancer/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 For many Cancer placements, 2026 becomes a year of:
 
 * emotional maturity

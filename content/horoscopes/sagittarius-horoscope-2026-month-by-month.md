@@ -39,6 +39,8 @@ Running toward something is not always the same as healing from something.
 
 That becomes the emotional core of this year.
 
+**Looking ahead to 2027?** Read the [Sagittarius 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/sagittarius/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Sagittarius Experience in 2026?
 
 Sagittarius in 2026 experiences a year of movement becoming maturity. The first half of the year exposes emotional restlessness, attraction, career pressure, fear of limitation, burnout, and the limits of constant stimulation. The second half brings stronger emotional boundaries, ambition, relationship truth, inner confidence, stability, and a calmer understanding of freedom.

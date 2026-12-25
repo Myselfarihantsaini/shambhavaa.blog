@@ -41,6 +41,8 @@ Sometimes it is emotional avoidance.
 
 That becomes the emotional core of this year.
 
+**Looking ahead to 2027?** Read the [Gemini 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/gemini/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Gemini Experience in 2026?
 
 Gemini in 2026 experiences a psychologically important year of mental overload becoming emotional clarity. The first half of the year exposes restlessness, attraction, career pressure, communication patterns, burnout, and nervous system fatigue. The second half brings emotional boundaries, career visibility, relationship truth, quieter confidence, and a calmer inner reality.

@@ -41,6 +41,8 @@ But 2026 asks a deeper question:
 
 Who are you when you are no longer performing strength for everyone else?
 
+**Looking ahead to 2027?** Read the [Leo 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/leo/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Leo Experience in 2026?
 
 Leo in 2026 experiences a powerful year of emotional maturity, career visibility, relationship clarity, and inner confidence. The first half of the year exposes exhaustion, validation patterns, pressure, and burnout. The second half brings stronger boundaries, increased recognition, relationship truth, leadership, and a more grounded identity.

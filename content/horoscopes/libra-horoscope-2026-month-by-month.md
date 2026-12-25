@@ -39,6 +39,8 @@ Are you creating balance, or are you abandoning yourself to avoid conflict?
 
 That becomes the emotional core of the year.
 
+**Looking ahead to 2027?** Read the [Libra 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/libra/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Libra Experience in 2026?
 
 Libra in 2026 experiences a year of emotional maturity and stronger self-respect. The first half of the year exposes fatigue, relationship pressure, career self-worth questions, boundary lessons, burnout, and the cost of silent adjustment. The second half brings social selectiveness, visibility, relationship truth, clearer decisions, inner transformation, and new emotional standards.

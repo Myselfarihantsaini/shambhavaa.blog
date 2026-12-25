@@ -39,6 +39,8 @@ Not everything you feel emotionally actually belongs to you.
 
 That becomes the emotional core of this year.
 
+**Looking ahead to 2027?** Read the [Pisces 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/pisces/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Pisces Experience in 2026?
 
 Pisces in 2026 experiences a powerful year of emotional and psychological transformation. The first half of the year exposes emotional exhaustion, attachment patterns, escapism, purpose confusion, and burnout. The second half brings stronger emotional boundaries, creative visibility, relationship truth, spiritual healing, and a more grounded emotional identity.

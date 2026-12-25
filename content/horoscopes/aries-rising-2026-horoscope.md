@@ -37,6 +37,8 @@ For the month-by-month version of this same Aries Lagna prediction, read [Aries 
 
 For the general Aries sign reading, read [Aries Horoscope 2026: The Year Your Fire Learns Direction](/horoscopes/aries-horoscope-2026-month-by-month).
 
+**Looking ahead to 2027?** The new forecasts are written by Moon sign. If you know yours, open the [2027 horoscope for all 12 Moon signs](https://shambhavaa.com/horoscope-2027/). If you don't, the [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Aries Rising Experience in 2026?
 
 For Aries Rising, 2026 is a year of controlled progress. Income and opportunities can rise through networks, social reach, professional contacts, digital platforms, and unconventional circles. At the same time, expenses, sleep disturbance, emotional isolation, private pressure, and hidden stress must be managed carefully.

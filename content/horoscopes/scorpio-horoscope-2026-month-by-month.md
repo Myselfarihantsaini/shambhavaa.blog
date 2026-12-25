@@ -39,6 +39,8 @@ Not every intense emotional connection is healthy emotional closeness.
 
 That lesson changes everything this year.
 
+**Looking ahead to 2027?** Read the [Scorpio 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/scorpio/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Scorpio Experience in 2026?
 
 Scorpio in 2026 experiences a powerful year of psychological transformation. The first half of the year exposes emotional exhaustion, attachment wounds, career pressure, burnout, and nervous system overload. The second half brings stronger boundaries, ambition, relationship truth, deeper self-respect, and a calmer form of emotional power.

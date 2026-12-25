@@ -39,6 +39,8 @@ Your fire is powerful, but it needs direction.
 
 This is the emotional core of the year.
 
+**Looking ahead to 2027?** Read the [Aries 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/aries/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Aries Experience in 2026?
 
 Aries in 2026 experiences a year of raw fire becoming focused discipline. The first half of the year exposes restlessness, emotional impatience, passion, career pressure, financial discipline, burnout, and the need for better self-control. The second half brings stronger boundaries, visibility, relationship truth, strategic leadership, emotional transformation, and clearer direction.

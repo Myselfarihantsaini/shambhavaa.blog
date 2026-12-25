@@ -39,6 +39,8 @@ For the full house-wise overview, read [Aries Rising 2026 overview](/horoscopes/
 
 For the general Aries sign forecast, read [Aries Horoscope 2026: The Year Your Fire Learns Direction](/horoscopes/aries-horoscope-2026-month-by-month).
 
+**Looking ahead to 2027?** The new forecasts are written by Moon sign. If you know yours, open the [2027 horoscope for all 12 Moon signs](https://shambhavaa.com/horoscope-2027/). If you don't, the [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Aries Rising Experience Month by Month in 2026?
 
 Aries Rising begins 2026 with hidden pressure, expenses, restlessness, and the need for emotional control. The first half pushes career effort, communication, networking, budgeting, and nervous system discipline. The middle of the year opens new doors through contacts and social reach. The second half brings stronger boundaries, visibility, relationship truth, leadership, emotional clearing, and a more mature sense of direction.

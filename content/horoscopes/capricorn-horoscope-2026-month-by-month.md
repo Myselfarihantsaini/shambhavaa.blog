@@ -41,6 +41,8 @@ But 2026 asks a different question:
 
 Who are you when you are no longer surviving only through responsibility?
 
+**Looking ahead to 2027?** Read the [Capricorn 2027 horoscope by Moon sign](https://shambhavaa.com/horoscope-2027/capricorn/), with the dates of Saturn, Jupiter, Rahu and Ketu. Not sure of your Moon sign? The [free Moon sign calculator](https://shambhavaa.com/tools/moon-sign-nakshatra/) shows it.
+
 ## Direct Answer: What Will Capricorn Experience in 2026?
 
 Capricorn in 2026 experiences a serious but transformative year. The first half of the year may feel emotionally heavy, financially cautious, and psychologically demanding. The second half brings stronger boundaries, professional recognition, emotional clarity, and a calmer internal identity.
